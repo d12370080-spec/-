@@ -1,0 +1,73 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  background: #222;
+  color: white;
+  padding: 16px;
+}
+
+nav a {
+  color: white;
+  margin-right: 16px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  padding: 24px;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* 作品排版 */
+.works {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.work-item {
+  flex: 1 1 calc(50% - 16px);
+  border: 1px solid #ccc;
+  padding: 16px;
+  transition: transform 0.3s;
+}
+
+.work-item:hover {
+  transform: scale(1.03);
+}
+
+/* 平板 */
+@media screen and (max-width: 800px) {
+  .work-item {
+    flex: 1 1 100%;
+  }
+}
+
+/* 手機 */
+@media screen and (max-width: 400px) {
+  nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  main {
+    padding: 16px;
+  }
+}
